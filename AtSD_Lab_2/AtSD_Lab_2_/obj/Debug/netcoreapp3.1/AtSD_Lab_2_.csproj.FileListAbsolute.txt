@@ -1,0 +1,26 @@
+D:\Мои файлы\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\bin\Debug\netcoreapp3.1\AtSD_Lab_2_.exe
+D:\Мои файлы\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\bin\Debug\netcoreapp3.1\AtSD_Lab_2_.deps.json
+D:\Мои файлы\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\bin\Debug\netcoreapp3.1\AtSD_Lab_2_.runtimeconfig.json
+D:\Мои файлы\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\bin\Debug\netcoreapp3.1\AtSD_Lab_2_.runtimeconfig.dev.json
+D:\Мои файлы\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\bin\Debug\netcoreapp3.1\AtSD_Lab_2_.dll
+D:\Мои файлы\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\bin\Debug\netcoreapp3.1\AtSD_Lab_2_.pdb
+D:\Мои файлы\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\obj\Debug\netcoreapp3.1\AtSD_Lab_2_.csprojAssemblyReference.cache
+D:\Мои файлы\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\obj\Debug\netcoreapp3.1\AtSD_Lab_2_.AssemblyInfoInputs.cache
+D:\Мои файлы\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\obj\Debug\netcoreapp3.1\AtSD_Lab_2_.AssemblyInfo.cs
+D:\Мои файлы\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\obj\Debug\netcoreapp3.1\AtSD_Lab_2_.csproj.CoreCompileInputs.cache
+D:\Мои файлы\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\obj\Debug\netcoreapp3.1\AtSD_Lab_2_.dll
+D:\Мои файлы\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\obj\Debug\netcoreapp3.1\AtSD_Lab_2_.pdb
+D:\Мои файлы\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\obj\Debug\netcoreapp3.1\AtSD_Lab_2_.genruntimeconfig.cache
+E:\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\bin\Debug\netcoreapp3.1\AtSD_Lab_2_.exe
+E:\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\bin\Debug\netcoreapp3.1\AtSD_Lab_2_.deps.json
+E:\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\bin\Debug\netcoreapp3.1\AtSD_Lab_2_.runtimeconfig.json
+E:\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\bin\Debug\netcoreapp3.1\AtSD_Lab_2_.runtimeconfig.dev.json
+E:\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\bin\Debug\netcoreapp3.1\AtSD_Lab_2_.dll
+E:\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\bin\Debug\netcoreapp3.1\AtSD_Lab_2_.pdb
+E:\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\obj\Debug\netcoreapp3.1\AtSD_Lab_2_.csprojAssemblyReference.cache
+E:\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\obj\Debug\netcoreapp3.1\AtSD_Lab_2_.AssemblyInfoInputs.cache
+E:\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\obj\Debug\netcoreapp3.1\AtSD_Lab_2_.AssemblyInfo.cs
+E:\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\obj\Debug\netcoreapp3.1\AtSD_Lab_2_.csproj.CoreCompileInputs.cache
+E:\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\obj\Debug\netcoreapp3.1\AtSD_Lab_2_.dll
+E:\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\obj\Debug\netcoreapp3.1\AtSD_Lab_2_.pdb
+E:\ХНУРЭ\1_2\АтСД\Лабы\2\AtSD_Lab_2_\AtSD_Lab_2_\obj\Debug\netcoreapp3.1\AtSD_Lab_2_.genruntimeconfig.cache

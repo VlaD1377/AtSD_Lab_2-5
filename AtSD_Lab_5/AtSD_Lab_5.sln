@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31205.134
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AtSD_Lab_5", "AtSD_Lab_5\AtSD_Lab_5.csproj", "{7AE0AEBF-A60B-4453-ABE0-4C5E940E4011}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7AE0AEBF-A60B-4453-ABE0-4C5E940E4011}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7AE0AEBF-A60B-4453-ABE0-4C5E940E4011}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7AE0AEBF-A60B-4453-ABE0-4C5E940E4011}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7AE0AEBF-A60B-4453-ABE0-4C5E940E4011}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EF112488-A9D7-4A75-90F2-EDBFCDADD547}
+	EndGlobalSection
+EndGlobal

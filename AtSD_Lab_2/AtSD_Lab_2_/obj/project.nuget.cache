@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "G8dt5qU4YymzFkbXoHDPaSInDT3KQY4e3De0k9ZBuUL/m0qH0Ye1Xx0o9H5JEvrGKH/5IDEfnxYqYxe8krTuow==",
+  "success": true,
+  "projectFilePath": "E:\\ХНУРЭ\\1_2\\АтСД\\Лабы\\2\\AtSD_Lab_2_\\AtSD_Lab_2_\\AtSD_Lab_2_.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\admin\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.31\\microsoft.netcore.app.host.win-x64.3.1.31.nupkg.sha512"
+  ],
+  "logs": []
+}
